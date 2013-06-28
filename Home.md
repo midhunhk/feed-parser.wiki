@@ -1,0 +1,1 @@
+Welcome to the the-bing-image-of-the-day-parser wiki!
